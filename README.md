@@ -33,11 +33,10 @@ Dec 14, 2026 · @Profesor Ines
 
 ## Fases de la Práctica en WordPress.com
 
-| Fase | Contenido | Sesiones orientativas |
-| --- | --- | --- |
-
 Cada alumno o alumna crea una cuenta gratuita en WordPress.com y construye en ella la web de TecnoBarrio (web ficticia). En la próxima práctica, montarás en su propio servidor en AWS, así que esta práctica sirve para aprender a manejar WordPress sin preocuparse aún de la instalación.
 
+| Fase | Contenido | Sesiones orientativas |
+| --- | --- | --- |
 | Parte 1 | Alta en WordPress.com y creación del sitio | 1 |
 | Parte 2 | Primeros pasos en el panel | 1 |
 | Parte 3 | Plantilla gratuita | 1 |
@@ -63,11 +62,11 @@ Al terminar tendrás una cuenta de WordPress.com y un sitio gratuito con una dir
 1. Entra en [wordpress.com/es](https://wordpress.com/es/) y pulsa **Empezar**.
 2. Regístrate con tu correo y una contraseña robusta. No uses tu cuenta de Google personal si el centro os ha dado un correo propio.
 3. Abre el correo de confirmación que te llega y pulsa el enlace para verificar la cuenta.
-4. Cuando te pregunte por el nombre o dominio del sitio, escribe el nombre de tu proyecto seguido de tu apellido, por ejemplo `tecnobarrio-garcia`, y elige la opción **gratuita** que termina en `.wordpress.com`. No elijas ningún dominio de pago.
+4. Cuando te pregunte por el nombre o dominio del sitio, escribe tecnoBarrio seguido de tu apellido, por ejemplo `tecnobarrio-garcia`, y elige la opción **gratuita** que termina en `.wordpress.com`. No elijas ningún dominio de pago.
 5. En la elección de plan, pulsa **Empezar con el plan gratuito** (o «Continuar gratis»). Si en algún momento aparece una pantalla de pago, vuelve atrás: esta práctica no necesita nada de pago.
 6. Si el asistente pregunta por el objetivo del sitio o te ofrece diseños, puedes saltar esos pasos: la plantilla se elige en la Parte 3.
 7. En el panel, ve a **Ajustes → Generales** y comprueba:
-   - **Título del sitio:** el nombre del proyecto.
+   - **Título del sitio:** TecnoBarrio.
    - **Lema:** una frase que lo describa.
    - **Idioma:** Español.
    - **Zona horaria:** Madrid.
