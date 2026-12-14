@@ -1,6 +1,6 @@
 # Práctica: Creación de un Sitio Web en WordPress.com
 
-Dec 14, 2026 · @Profesor Ines
+Dec 14, 2026 · @Profesora Teresa 
 
 - [Introducción](#Introducción)
 - [Fases de la Práctica en WordPress.com](#Fases-de-la-Práctica-en-WordPress.com)
@@ -46,6 +46,7 @@ Cada alumno o alumna crea una cuenta gratuita en WordPress.com y construye en el
 **Objetivos de aprendizaje**
 
 - Distinguir un WordPress alojado (WordPress.com) de uno instalado en un servidor propio.
+- Crear un nuevo sitio web TecnoBarrio lo más parecido posible a http://100.57.16.108/
 - Manejar el panel de administración y el editor de bloques.
 - Aplicar y personalizar una plantilla.
 - Organizar un sitio con páginas, entradas, categorías, menús y usuarios con distintos roles.
