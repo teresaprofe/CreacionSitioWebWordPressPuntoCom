@@ -9,7 +9,7 @@ Dec 14, 2026 · @Profesor Ines
 - [Parte 3. Elegir y activar una plantilla gratuita](#parte-3-elegir-y-activar-una-plantilla-gratuita)
 - [Parte 4. Páginas, portada, menú y pie](#parte-4-páginas-portada-menú-y-pie)
 - [Parte 5. Entradas, formulario, mapa y usuarios](#parte-5-entradas-formulario-mapa-y-usuarios)
-- [Diferencias entre WordPress.com gratuito y WordPress en AWS](#diferencias-entre-wordpresscom-gratuito-y-wordpress-en-aws)
+- [Entrega](#Entrega)
 
 ## Introducción
 **WordPress.com** es una plataforma en línea propiedad de **Automattic** que permite crear y publicar sitios web o blogs usando el software WordPress con alojamiento gestionado. Funciona como un servicio todo en uno: te registras, eliges un plan y ellos se encargan de los servidores, la seguridad, las copias de seguridad y el mantenimiento técnico. Puedes montar proyectos web sin ocuparte de la parte técnica del servidor.
