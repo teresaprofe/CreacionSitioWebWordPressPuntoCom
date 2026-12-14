@@ -15,8 +15,8 @@ Dec 14, 2026 · @Profesor Ines
 **WordPress.com** es una plataforma en línea propiedad de **Automattic** que permite crear y publicar sitios web o blogs usando el software WordPress con alojamiento gestionado. Funciona como un servicio todo en uno: te registras, eliges un plan y ellos se encargan de los servidores, la seguridad, las copias de seguridad y el mantenimiento técnico. Puedes montar proyectos web sin ocuparte de la parte técnica del servidor.
 
 **Diferencia clave frente a WordPress.org**
-• WordPress.com: es la versión alojada y gestionada por **Automattic**. Tiene un plan gratuito con funciones básicas (y subdominio .wordpress.com) y planes de pago con dominio propio, más personalización y plugins.
-• WordPress.org: es el software libre de código abierto que descargas para instalar por tu cuenta en un alojamiento web contratado aparte.
+- **WordPress.com**: es la versión alojada y gestionada por **Automattic**. Tiene un plan gratuito con funciones básicas (y subdominio .wordpress.com) y planes de pago con dominio propio, más personalización y plugins.
+- **WordPress.org**: es el software libre de código abierto que descargas para instalar por tu cuenta en un alojamiento web contratado aparte.
 
 | Aspecto | WordPress.com (plan gratuito) | WordPress en AWS (servidor propio) |
 | --- | --- | --- |
