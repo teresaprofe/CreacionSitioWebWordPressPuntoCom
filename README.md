@@ -3,6 +3,7 @@
 Dec 14, 2026 · @Profesor Ines
 
 - [Introducción](#Introducción)
+- [Fases de la Práctica en WordPress.com](#Fases-de-la-Práctica-en-WordPress.com)
 - [Parte 1. Alta en WordPress.com y creación del sitio](#parte-1-alta-en-wordpresscom-y-creación-del-sitio)
 - [Parte 2. Primeros pasos en el panel](#parte-2-primeros-pasos-en-el-panel)
 - [Parte 3. Elegir y activar una plantilla gratuita](#parte-3-elegir-y-activar-una-plantilla-gratuita)
@@ -17,7 +18,22 @@ Dec 14, 2026 · @Profesor Ines
 • WordPress.com: es la versión alojada y gestionada por **Automattic**. Tiene un plan gratuito con funciones básicas (y subdominio .wordpress.com) y planes de pago con dominio propio, más personalización y plugins.
 • WordPress.org: es el software libre de código abierto que descargas para instalar por tu cuenta en un alojamiento web contratado aparte.
 
-| Fase | Contenido | Sesiones orientativas (55 min) |
+| Aspecto | WordPress.com (plan gratuito) | WordPress en AWS (servidor propio) |
+| --- | --- | --- |
+| Instalación | Ninguna: el sitio ya está listo | Instalas tú Apache, PHP, MariaDB y WordPress |
+| Dirección | `nombre.wordpress.com` | IP elástica de la instancia (o dominio propio) |
+| Plantillas | Solo las gratuitas del catálogo | Cualquiera, también subidas como `.zip` |
+| Plugins | No se pueden instalar | Cualquiera del directorio oficial |
+| Formulario | Bloque Formulario incluido | Plugin, por ejemplo Contact Form 7 |
+| Mapa con iframe | No permitido | Permitido con el bloque HTML personalizado |
+| CSS personalizado | No disponible | Disponible |
+| Espacio | 1 GB | El disco de la instancia (10 GB en la práctica) |
+| Base de datos y copias | Las gestiona WordPress.com | Las gestionas tú (`mysqldump`, exportar) |
+| Coste | Gratis | Crédito del Learner Lab |
+
+## Fases de la Práctica en WordPress.com
+
+| Fase | Contenido | Sesiones orientativas |
 | --- | --- | --- |
 
 Cada alumno o alumna crea una cuenta gratuita en WordPress.com y construye en ella la web de TecnoBarrio (web ficticia). En la próxima práctica, montarás en su propio servidor en AWS, así que esta práctica sirve para aprender a manejar WordPress sin preocuparse aún de la instalación.
@@ -154,22 +170,8 @@ La persona invitada recibe un correo y debe aceptar la invitación con su propia
 
 ## Diferencias entre WordPress.com gratuito y WordPress en AWS
 
-El contenido del sitio es el mismo en las dos prácticas. Lo que cambia es quién administra el servidor y, por tanto, qué se puede tocar. Al terminar la práctica de AWS, la memoria debe incluir esta comparación con tus propias palabras.
 
-| Aspecto | WordPress.com (plan gratuito) | WordPress en AWS (servidor propio) |
-| --- | --- | --- |
-| Instalación | Ninguna: el sitio ya está listo | Instalas tú Apache, PHP, MariaDB y WordPress |
-| Dirección | `nombre.wordpress.com` | IP elástica de la instancia (o dominio propio) |
-| Plantillas | Solo las gratuitas del catálogo | Cualquiera, también subidas como `.zip` |
-| Plugins | No se pueden instalar | Cualquiera del directorio oficial |
-| Formulario | Bloque Formulario incluido | Plugin, por ejemplo Contact Form 7 |
-| Mapa con iframe | No permitido | Permitido con el bloque HTML personalizado |
-| CSS personalizado | No disponible | Disponible |
-| Espacio | 1 GB | El disco de la instancia (10 GB en la práctica) |
-| Base de datos y copias | Las gestiona WordPress.com | Las gestionas tú (`mysqldump`, exportar) |
-| Coste | Gratis | Crédito del Learner Lab |
 
-Fuentes de las limitaciones del plan gratuito: [precios de WordPress.com](https://wordpress.com/pricing/), [CSS](https://wordpress.com/support/editing-css/css-support/) y [bloque HTML personalizado](https://wordpress.com/support/wordpress-editor/blocks/custom-html-block/).
 
 
 - PLa ficha del Proyecto Intermodular ya entregada: nombre, finalidad, público, secciones principales y colores.
