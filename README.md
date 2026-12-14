@@ -168,9 +168,14 @@ La persona invitada recibe un correo y debe aceptar la invitación con su propia
 - [ ] La profesora ha aceptado la invitación como Editora.
 - [ ] El sitio se ve bien en el móvil.
 
-## Diferencias entre WordPress.com gratuito y WordPress en AWS
+## Entrega
 
+La entrega se realizará en un único archivo PDF que contenga:
 
+- Portada con tu nombre y el título de la práctica.
+- Objetivo de la práctica y capturas de pantalla y la explicación (sólo las 5 capturas solicitadas).
+- Enlace a tu sitio WordPress (debe de funcionar el enlace)
+- La conclusión y valoración personal.
 
 
 
