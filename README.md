@@ -174,10 +174,6 @@ La entrega se realizará en un único archivo PDF que contenga:
 
 - Portada con tu nombre y el título de la práctica.
 - Objetivo de la práctica y capturas de pantalla y la explicación (sólo las 5 capturas solicitadas).
-- Enlace a tu sitio WordPress (debe de funcionar el enlace)
+- Enlace a tu sitio Wordpress (`nombre.wordpress.com`), invitación a la profesora como Editora
 - La conclusión y valoración personal.
 
-
-
-- PLa ficha del Proyecto Intermodular ya entregada: nombre, finalidad, público, secciones principales y colores.
-**Entregables:** dirección del sitio (`nombre.wordpress.com`), invitación a la profesora como Editora y una memoria breve con una captura por cada parte.
